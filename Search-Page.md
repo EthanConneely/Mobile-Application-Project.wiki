@@ -1,5 +1,3 @@
-# Search Page
-
 The search page consists of a search bar and a randomly selected app from the database that has an episode release soon.
 <div align="center">
 <img src="https://user-images.githubusercontent.com/14964651/165097856-5eb60880-e15d-4385-8a1f-fb90ef29f71a.png"/>
