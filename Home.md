@@ -12,4 +12,22 @@ Tapping on search will expand the search bar and bring up the keyboard letting t
 <img src="https://user-images.githubusercontent.com/14964651/165098278-5b855b89-fb54-41c5-8b26-0db8670a8c8d.png"/>
 </div>
 
+When you pick a tv show from the list it will show you the poster and a brief summary of the show that I
+<div align="center">
+<img src="https://user-images.githubusercontent.com/14964651/165098837-0d93e554-1aba-4092-b622-0aa71daf1962.png"/>
+</div>
+
+At the bottom is a dropdown menu with each season and their respective episodes.
+<div align="center">
+<img src="https://user-images.githubusercontent.com/14964651/165099271-3c4614da-5ee2-47b8-8d55-2e9641e12b3a.png"/>
+</div>
+
+Clicking/tapping on the episode name will bring you to the tvmaze page for the episode.
+<div align="center">
+<img src="https://user-images.githubusercontent.com/14964651/165101433-f0168bd7-95e9-44ed-8398-bbb1050617c3.png"/>
+</div>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/14964651/165102643-e72dd455-82dc-4260-a55c-eb2a9a1a6e7b.png"/>
+</div>
 
