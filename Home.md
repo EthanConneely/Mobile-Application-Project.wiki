@@ -1,5 +1,3 @@
-Welcome to the User Guide!
-
 # Search Page
 
 The search page consists of a search bar and a randomly selected app from the database that has an episode release soon.
@@ -26,9 +24,3 @@ Clicking/tapping on the episode name will bring you to the tvmaze page for the e
 <div align="center">
 <img src="https://user-images.githubusercontent.com/14964651/165101433-f0168bd7-95e9-44ed-8398-bbb1050617c3.png"/>
 </div>
-
-The watch page consists of a list of saved episodes that you are watching at that time. Each with a button letting you click unwatch to remove them for the list if you finished watching them.
-<div align="center">
-<img src="https://user-images.githubusercontent.com/14964651/165102643-e72dd455-82dc-4260-a55c-eb2a9a1a6e7b.png"/>
-</div>
-
